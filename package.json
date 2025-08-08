@@ -1,0 +1,7 @@
+{
+  "name": "API-REST",
+  "packageManager": "yarn@4.9.2",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
